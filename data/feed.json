@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:29:58.104671+00:00",
+ "updated": "2026-12-23T00:55:35.617518+00:00",
  "items": [
   {
    "date": "2026-12-22T01:58:20Z",
@@ -165,13 +165,6 @@
   {
    "date": "2026-12-05T08:00:00+00:00",
    "source": "Asia-Pacific Golf Confederation",
-   "title": "Hong Kong Junior Open Championship (Age 11 - 17) - Asia-Pacific Golf Confederation",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZ0R0ckJSdkY0MXJxck14dEtMMkwyc0FzY3pMUEJUX3A1QkxOcWZWLURYY0ZSUUQ4aV9Mc3o1VGhSUVJkR3FzLTN6UkpHYlo5ZmJTWmMyNjFfT2pXTWo5aEFqMGdWNGxjMDdxLU82bFhLTlFKcXh3cg?oc=5",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-05T08:00:00+00:00",
-   "source": "Asia-Pacific Golf Confederation",
    "title": "Hong Kong Junior Close Championship (Age 7- 10) - Asia-Pacific Golf Confederation",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vYTlYMXFDWmZmUTlRWGoyZ25sS2xpbndCQVRzQ3I4VFdtMnJUVklwWFhwTkVVcUlxSXVVRkFMM3BlMWhqLTFiMFBmdWZqSS1Kb3ZPNk5kWXMwUktvOGJ0Y3FMOTA0a3NHTDNDUVE5R0lqSXRGMzM4bmFjcw?oc=5",
    "kind": "news"
@@ -179,8 +172,8 @@
   {
    "date": "2026-12-05T08:00:00+00:00",
    "source": "Asia-Pacific Golf Confederation",
-   "title": "Hong Kong Close Amateur & Mid Amateur Championships - Asia-Pacific Golf Confederation",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtY2ltc205ZkhXRFBuSl8ydm95YktlTlJTWWMxYmMyOVpOamtRcGFTMHVPbGpEU1FTX2RQR0wwZzhHbHlEUUZ1WUVrR05nVnBoT09kTUNtQmU4cW1nOEhQNzFFZWpqV2k2bm1IRS05LTBLUlFCbHlhRDloc2FoRG8?oc=5",
+   "title": "Hong Kong Junior Open Championship (Age 11 - 17) - Asia-Pacific Golf Confederation",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZ0R0ckJSdkY0MXJxck14dEtMMkwyc0FzY3pMUEJUX3A1QkxOcWZWLURYY0ZSUUQ4aV9Mc3o1VGhSUVJkR3FzLTN6UkpHYlo5ZmJTWmMyNjFfT2pXTWo5aEFqMGdWNGxjMDdxLU82bFhLTlFKcXh3cg?oc=5",
    "kind": "news"
   },
   {
@@ -188,6 +181,13 @@
    "source": "Asia-Pacific Golf Confederation",
    "title": "Hong Kong Ladies Close Amateur & Mid Amateur Championships - Asia-Pacific Golf Confederation",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzI2VXNEMUFuY3k4VmlIcDI0dXRTQzlMVV9xS1YtNWE0eVppUDlNdXNGVUlfbDVZMXFrZjBnMkZUcFdkRUl5eTRxM0Fub3FPNXk3ZGRfZUR0MGNOOHhfSzBEN3k0YkdqeklFSjctcnFneVJwMUpKUlhpVWtxdk12dXA4NGkyMGw2RVZV?oc=5",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-05T08:00:00+00:00",
+   "source": "Asia-Pacific Golf Confederation",
+   "title": "Hong Kong Close Amateur & Mid Amateur Championships - Asia-Pacific Golf Confederation",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtY2ltc205ZkhXRFBuSl8ydm95YktlTlJTWWMxYmMyOVpOamtRcGFTMHVPbGpEU1FTX2RQR0wwZzhHbHlEUUZ1WUVrR05nVnBoT09kTUNtQmU4cW1nOEhQNzFFZWpqV2k2bm1IRS05LTBLUlFCbHlhRDloc2FoRG8?oc=5",
    "kind": "news"
   },
   {
@@ -244,6 +244,13 @@
    "source": "WebWire",
    "title": "IHG One Rewards Partners with Futu Championship to Offer Exclusive Golf and Travel Experiences - WebWire",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82U2o0S2JtNW1NWkViOHB4SWtBVm5ZYzA1dWVJbzlPclNUaDRuV0IwVUxBWU54Wks3bDJJbmZKLUhBUXdSRHdVM21DTTVwanh1WkRJRGlEbmhYVmUtajJmQw?oc=5",
+   "kind": "news"
+  },
+  {
+   "date": "2026-11-27T08:00:00+00:00",
+   "source": "AmateurGolf.com",
+   "title": "APGC Senior Amateur: Brent Paterson claims record third title, Atsuko Moriya triumphs on debut - AmateurGolf.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbkhtUDdfUmZHazdhZFdQcG1SaXkzSHhqd2hVN0p5aGh5eFJ6S0VzOFFiZjV2T0pZRk15dFVtZVhNOFQtX3dFSk9jTF9nSXFVR1dCdllCaWU3Tkh1WU9FNFFfbEN4NDhhUEVhQ3d2T1NldGNwcVVCT1lkSmVIUTRLaGlFeTdVQ19ySTluLW0xdVg?oc=5",
    "kind": "news"
   },
   {
@@ -552,13 +559,6 @@
    "source": "Rediff.com",
    "title": "Cheema, Kaushal, Shrivastava Dominate US Kids Golf Tour - Rediff.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlo3TnB4azBCYnRRWEYwX1lpRE1QQnpWdnRMcXdPY3pkejRlaVlFdjRYYWNQc0lkeHVHT0ZrNzV0MkFwMjY1cUp2bEJ5VHZBRGcyLU9uLWhVdHc4bnF5cUF0U1Y4RFd1NkdWRGx6WFlHYkVxOGFzMGttZEFvRkpkWWxxNjUwTnpOd3dzYk9pVnNDbTNDSTZ1Zlk3ak5NclgyVWVIS05BQ0XSAasBQVVfeXFMTXhlQ1FOOUpwMG41YWl5bTd1X0FaVHJ5TlBYenF1VF8xbEgySXRuRzY1clRQV1dVWXJDQW45THc5NlUxTTlxN0tIOUtpNDBZNzM3RXp6N05QWUhJQVZnb3VzUVJPVG9PMkg1bTUxM2R2STgxVGZ5NVRBcE5YSDFKdkdBSWxuWUJfaEYxY0U1LXREYnFQa3ZBSExRV043ODhDbzFGNjRVTUJQTWZR?oc=5",
-   "kind": "news"
-  },
-  {
-   "date": "2026-10-21T20:20:25+00:00",
-   "source": "Irish Golfer Magazine",
-   "title": "Stomach issues rule McKibbin out of Hong Kong defence - Irish Golfer Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVBPNWlHbTZzOTZJeUtzWEphQ3dMWV9TVG9nWVVOR2dpaEROUk1oX0dDelJIM29HY3JjNFhlZzZuaTdxRGhKSE01SVhPTW02SWxCbXFOY0o0VHNXS2ZWNUt4NDJ6UE1SX054c2NzRUwtTVEycGlEbWE1NnhCUkNsak9NQnpmZy03LXdFbWZnZXFObE1HYzJRSl9EbTNoeUV6MUZjU1RPbkk?oc=5",
    "kind": "news"
   }
  ]
