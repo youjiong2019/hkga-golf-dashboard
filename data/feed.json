@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:44:42.702472+00:00",
+ "updated": "2026-12-31T01:27:22.582385+00:00",
  "items": [
   {
    "date": "2026-12-26T19:59:28+00:00",
@@ -142,13 +142,6 @@
    "kind": "news"
   },
   {
-   "date": "2026-12-07T19:20:34+00:00",
-   "source": "The Golf Wire",
-   "title": "U.S. Kids Golf Presents 2026 Top 50 Kids Coaches, Master Kids Coaches - The Golf Wire",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0bnZRendUbVBnbktlblZaWUhpRWk5a2FKTnZPVHYwanpFV2dBVkVHQ2Q0eDVwV2xRZjFxeVhJSjZ3SV9odzVxOHF2eXdTNnVuZVZxbjBLa0xIWHlyOGc?oc=5",
-   "kind": "news"
-  },
-  {
    "date": "2026-12-07T13:57:37+00:00",
    "source": "The Independent Uganda",
    "title": "Matsiko records an ace at NCBA Bank US Kids Golf tour in Entebbe - The Independent Uganda",
@@ -170,17 +163,17 @@
    "kind": "news"
   },
   {
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "The Golf Wire",
+   "title": "U.S. Kids Golf Presents 2026 Top 50 Kids Coaches, Master Kids Coaches - The Golf Wire",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0bnZRendUbVBnbktlblZaWUhpRWk5a2FKTnZPVHYwanpFV2dBVkVHQ2Q0eDVwV2xRZjFxeVhJSjZ3SV9odzVxOHF2eXdTNnVuZVZxbjBLa0xIWHlyOGc?oc=5",
+   "kind": "news"
+  },
+  {
    "date": "2026-12-05T18:49:07+00:00",
    "source": "Asia-Pacific Golf Confederation",
    "title": "Hong Kong Open Amateur & Mid Amateur Championships - Asia-Pacific Golf Confederation",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10SDJQT0M1RlhFWVVSRkFtWWVsZk5XTjJLeWJPQU9uU3hXTHI0bDltSWF4Zl9lMUlaWWFvcU9MRmpMVmlWZEJBVmxSVEtPVUZUOWNRZkdPaU54Z1ZMZkluV29EVXVMWXBDYnlmeFotRkZNdjhLeXBRZWxJWnU2UQ?oc=5",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-05T15:24:11+00:00",
-   "source": "Asia-Pacific Golf Confederation",
-   "title": "Hong Kong Junior Close Championship (Age 11- 17) - Asia-Pacific Golf Confederation",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5makZtQUVTc2ptRk9XdXE1TFhQRGZOYzBnVVc2Q0t0SjV0Qk5tSVFCZzQ4bmV3S2dKeEwweVBhN0xaRUR5em9XZWVQN1JiOFdkd3JnbUpUd0JKT1pPakNWbngycVRwcVk1UjJITEVwckJXSzRIc0ZMS3JvRms?oc=5",
    "kind": "news"
   },
   {
@@ -193,8 +186,8 @@
   {
    "date": "2026-12-05T08:00:00+00:00",
    "source": "Asia-Pacific Golf Confederation",
-   "title": "Hong Kong Junior Close Championship (Age 7- 10) - Asia-Pacific Golf Confederation",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vYTlYMXFDWmZmUTlRWGoyZ25sS2xpbndCQVRzQ3I4VFdtMnJUVklwWFhwTkVVcUlxSXVVRkFMM3BlMWhqLTFiMFBmdWZqSS1Kb3ZPNk5kWXMwUktvOGJ0Y3FMOTA0a3NHTDNDUVE5R0lqSXRGMzM4bmFjcw?oc=5",
+   "title": "Hong Kong Junior Close Championship (Age 11- 17) - Asia-Pacific Golf Confederation",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5makZtQUVTc2ptRk9XdXE1TFhQRGZOYzBnVVc2Q0t0SjV0Qk5tSVFCZzQ4bmV3S2dKeEwweVBhN0xaRUR5em9XZWVQN1JiOFdkd3JnbUpUd0JKT1pPakNWbngycVRwcVk1UjJITEVwckJXSzRIc0ZMS3JvRms?oc=5",
    "kind": "news"
   },
   {
@@ -216,6 +209,13 @@
    "source": "Asia-Pacific Golf Confederation",
    "title": "Hong Kong Ladies Close Amateur & Mid Amateur Championships - Asia-Pacific Golf Confederation",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzI2VXNEMUFuY3k4VmlIcDI0dXRTQzlMVV9xS1YtNWE0eVppUDlNdXNGVUlfbDVZMXFrZjBnMkZUcFdkRUl5eTRxM0Fub3FPNXk3ZGRfZUR0MGNOOHhfSzBEN3k0YkdqeklFSjctcnFneVJwMUpKUlhpVWtxdk12dXA4NGkyMGw2RVZV?oc=5",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-05T08:00:00+00:00",
+   "source": "Asia-Pacific Golf Confederation",
+   "title": "Hong Kong Junior Close Championship (Age 7- 10) - Asia-Pacific Golf Confederation",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vYTlYMXFDWmZmUTlRWGoyZ25sS2xpbndCQVRzQ3I4VFdtMnJUVklwWFhwTkVVcUlxSXVVRkFMM3BlMWhqLTFiMFBmdWZqSS1Kb3ZPNk5kWXMwUktvOGJ0Y3FMOTA0a3NHTDNDUVE5R0lqSXRGMzM4bmFjcw?oc=5",
    "kind": "news"
   },
   {
